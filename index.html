@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b3a">
+<meta name="description" content="SEGSAM is building a connected ecosystem for discovery, commerce, services and communities.">
+<title>SEGSAM — One Platform. More Possibilities.</title>
+<style>
+:root{--navy:#071b3a;--blue:#1769e0;--light:#eef5ff;--ink:#14243b;--muted:#64748b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e7edf5}
+.nav{max-width:1160px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px;color:var(--navy)}
+.logo span{color:var(--blue)}
+.links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:600}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 20px;border-radius:9px;font-weight:700;border:0}
+.btn:hover{background:#1055bd}
+.hero{background:linear-gradient(125deg,#071b3a 0%,#103d7d 65%,#1769e0 100%);color:#fff;padding:88px 22px 95px}
+.hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff40;padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.08;margin:22px 0}
+.hero p{font-size:18px;color:#dce9ff;max-width:590px}
+.hero .btn{background:#fff;color:var(--navy);margin-top:14px}
+.hero-art{background:#ffffff12;border:1px solid #ffffff35;border-radius:25px;padding:28px;box-shadow:0 25px 60px #00112d55}
+.orbit{min-height:270px;display:grid;place-items:center;position:relative}
+.center{background:#fff;color:var(--navy);width:125px;height:125px;border-radius:30px;display:grid;place-items:center;font-size:25px;font-weight:900;box-shadow:0 10px 40px #00112d66}
+.bubble{position:absolute;background:#ffffff20;border:1px solid #ffffff55;padding:10px 14px;border-radius:12px;font-size:13px;font-weight:700}
+.b1{top:15px;left:5px}.b2{top:30px;right:0}.b3{bottom:20px;left:0}.b4{bottom:5px;right:5px}
+section{padding:75px 22px}
+.wrap{max-width:1100px;margin:auto}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:0 0 12px}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid #e5edf7;border-radius:17px;padding:25px;box-shadow:0 8px 25px #102b4b08}
+.card .symbol{font-size:27px}
+.card h3{color:var(--navy);margin:12px 0 6px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.soft{background:var(--light)}
+.statement{background:var(--navy);color:#fff;border-radius:22px;padding:42px;text-align:center}
+.statement h2{font-size:32px;margin:0 0 12px}
+.statement p{color:#d5e3f8;max-width:720px;margin:0 auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{padding:24px;border-left:3px solid var(--blue);background:#fff;border-radius:0 12px 12px 0}
+.step strong{color:var(--blue);font-size:13px;letter-spacing:1px}
+.step h3{margin:8px 0;color:var(--navy)}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.join{background:linear-gradient(120deg,#0b2b59,#1769e0);color:#fff;text-align:center}
+.join h2{font-size:36px;margin:0 0 10px}
+.join p{color:#dce9ff;max-width:650px;margin:0 auto 23px}
+.join .btn{background:#fff;color:var(--navy)}
+footer{background:#06152d;color:#d2def0;padding:30px 22px}
+.footer-inner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer small{color:#9fb1ca}
+@media(max-width:760px){
+ .links{gap:12px;font-size:12px}.links .btn{padding:9px 12px}
+ .hero{padding:65px 20px}.hero-inner{grid-template-columns:1fr;gap:30px}
+ .hero-art{max-width:480px;width:100%;margin:auto}
+ .cards,.steps{grid-template-columns:1fr}
+ section{padding:58px 20px}
+ .section-head h2{font-size:29px}
+ .statement{padding:30px 22px}
+}
+@media(max-width:420px){.links a:not(.btn){display:none}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+ <nav class="nav">
+  <a class="logo" href="#">SEG<span>SAM</span></a>
+  <div class="links">
+   <a href="#about">About</a>
+   <a href="#opportunities">What we're building</a>
+   <a class="btn" href="#join">Get involved</a>
+  </div>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div>
+   <span class="eyebrow">A NEW WAY TO CONNECT</span>
+   <h1>One platform.<br>More possibilities.</h1>
+   <p>Discover opportunities, connect with people, find services and explore new ways to grow — all within one connected ecosystem.</p>
+   <a class="btn" href="#about">Discover SEGSAM</a>
+  </div>
+  <div class="hero-art">
+   <div class="orbit">
+    <div class="center">SEGSAM</div>
+    <div class="bubble b1">Discover</div>
+    <div class="bubble b2">Connect</div>
+    <div class="bubble b3">Trade</div>
+    <div class="bubble b4">Grow</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head">
+   <h2>More than a marketplace</h2>
+   <p>SEGSAM is being built as a connected digital ecosystem where people, businesses and organisations can find opportunities and connect.</p>
+  </div>
+  <div class="statement">
+   <h2>Built around possibilities</h2>
+   <p>Our vision is to make discovering people, products, services and opportunities easier — starting with real needs in our communities.</p>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="opportunities">
+ <div class="wrap">
+  <div class="section-head">
+   <h2>What we're building</h2>
+   <p>A growing vision shaped by the needs of the people who will use it.</p>
+  </div>
+  <div class="cards">
+   <article class="card"><div class="symbol">🛍️</div><h3>Marketplace</h3><p>Discover products, compare options and connect with sellers.</p></article>
+   <article class="card"><div class="symbol">🧰</div><h3>Services & Skills</h3><p>Find skilled professionals and make your services discoverable.</p></article>
+   <article class="card"><div class="symbol">🤝</div><h3>Community</h3><p>Connect with people, groups and organisations around shared needs.</p></article>
+   <article class="card"><div class="symbol">🚐</div><h3>Mobility</h3><p>Explore ways to make transport information and connections easier to find.</p></article>
+   <article class="card"><div class="symbol">🏢</div><h3>Business</h3><p>Give businesses and organisations new ways to reach people.</p></article>
+   <article class="card"><div class="symbol">🌍</div><h3>Global vision</h3><p>Start with local needs and build towards a connected world.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-head">
+   <h2>Our journey</h2>
+   <p>We believe meaningful platforms are built by listening, learning and improving.</p>
+  </div>
+  <div class="steps">
+   <div class="step"><strong>01 — LISTEN</strong><h3>Understand real needs</h3><p>Learn from students, communities, businesses and service providers.</p></div>
+   <div class="step"><strong>02 — BUILD</strong><h3>Create useful solutions</h3><p>Develop practical tools around problems people actually experience.</p></div>
+   <div class="step"><strong>03 — GROW</strong><h3>Expand responsibly</h3><p>Improve with feedback and grow from local communities outward.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="join" id="join">
+ <div class="wrap">
+  <h2>Be part of what comes next.</h2>
+  <p>SEGSAM is at an early stage. We're listening to people and shaping the platform around real needs and opportunities.</p>
+  <a class="btn" href="#about">Explore our vision</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="footer-inner">
+  <div><div class="logo" style="color:white">SEG<span>SAM</span></div><small>One platform. More possibilities.</small></div>
+  <small>© 2026 SEGSAM. All rights reserved.</small>
+ </div>
+</footer>
+</body>
+</html>
